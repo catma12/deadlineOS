@@ -1,0 +1,7 @@
+project_id = "loryjmnptnpybbabhpit"
+
+[functions.extract]
+verify_jwt = false
+
+[functions.export-ics]
+verify_jwt = false

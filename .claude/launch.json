@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vite-dev",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd /Users/anniewang/Documents/MIT/Spring/PM/DeadlineOS && npm run dev"],
+      "port": 8080
+    },
+    {
+      "name": "vite-preview",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd /Users/anniewang/Documents/MIT/Spring/PM/DeadlineOS && npm run preview"],
+      "port": 4173
+    }
+  ]
+}
